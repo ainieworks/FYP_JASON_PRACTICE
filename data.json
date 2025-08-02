@@ -1,0 +1,15 @@
+{
+    "user": "Aynee Khan",
+    "goals": [
+        "Finish Python CLI",
+        "Do IELTS Listening Practice",
+        "Read 20 mins"
+    ],
+    "completed_tasks": [
+        {
+            "task": "CLI app based on json",
+            "date": "2025-08-02"
+        }
+    ],
+    "status": "focused"
+}
